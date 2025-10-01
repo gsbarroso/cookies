@@ -1,0 +1,31 @@
+# Ficheiros de Log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências
+node_modules/
+
+# Pasta de cache e builds do Expo
+.expo/
+
+# Pasta de build para a web
+dist/
+web-build/
+
+# Ficheiros de ambiente (contêm segredos)
+.env
+.env.local
+.env.*.local
+
+# Ficheiros do sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ficheiros de IDEs e editores
+.vscode/
+.idea/
+
+# Chaves de assinatura do Android
+*.jks
+*.keystore
